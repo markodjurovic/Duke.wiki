@@ -17,7 +17,8 @@ In regression mode property compare result is value of formula:
 `finalResult = result * high`
 
 where parameters are same as above.
-Final similarity result is sum of each property compare result + intercept value.
+Final similarity result is sum of **each property compare result + intercept value**.
+
 This is useful when you get your coefficients by linear regression of some training data.
 Intercept value is specified in duke configuration file by e.g.:
 `<property intercept="true">
