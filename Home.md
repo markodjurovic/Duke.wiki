@@ -1,4 +1,4 @@
-New features in this fork
+New features in this fork [[This fork features]]
 
 The Duke documentation lives in this wiki. The best place to begin is the [[GettingStarted]] page, but you may also want to see [[HowItWorks]].
 
