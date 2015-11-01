@@ -44,6 +44,14 @@ It is possible to turn on optimization, so if relation item A to item B is calcu
 
 ubacacheSize value represents maximum number of relations that can be cached. If it's value is -1 (default value) all relations will be cached. This solution is fastest but demand more memory.
 
+# Treat required properties as filter
+
+If you set
+
+    `<treatRequiredPropertiesAsFilter on="true" />`
+
+ then all required properties will acts like a filter. So item A and item B even will not be compared if there required properties' values are not same.
+
 # Parallel linkage mode
 
 Linkage mode (two sets cross compare) is also parallel using number of threads you specified.
