@@ -119,7 +119,7 @@ Example configuration file for linear mode:
 	
 	   <property lookup="required">
                <name>language</name>
-	       <low>0.0</low>
+               <low>0.0</low>
                <high>0.0</high>
 	   </property>                                
 	
