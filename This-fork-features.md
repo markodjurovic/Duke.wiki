@@ -21,6 +21,7 @@ Final similarity result is sum of **each property compare result + intercept val
 
 This is useful when you get your coefficients by linear regression of some training data.
 Intercept value is specified in duke configuration file by e.g.:
+
     <property intercept="true">
         <name>interceptValue</name>
         <comparator>co.ray.recommpoc.similarity.Duke.ActorComparator</comparator>
@@ -30,7 +31,7 @@ Intercept value is specified in duke configuration file by e.g.:
 
 where intercept value in formula is represented with high node value of property configuration. Default intercept value is 0.
 To use linear mode it is necessary to specify that in configuration file by:
-`<workingMode on="regression" />`
+     <workingMode on="regression" />
 
 By default working mode has value "regular" which means that Duke will work in its regular mode
 
