@@ -2,6 +2,7 @@
 Besides regular Duke mode which uses Bayeses computation of relations between items' properties, here there two modes more:
 
 * Linear
+
 In linear mode property compare will return value fallowing formula:
 
      finalResult = result * (high - low) + low
