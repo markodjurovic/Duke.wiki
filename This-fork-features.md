@@ -17,7 +17,7 @@ To use linear mode it is necessary to specify that in configuration file by:
 
 In regression mode property compare result is value of formula:
 
-    `finalResult = result * high`
+    finalResult = result * high
 
 where parameters are same as above.
 Final similarity result is sum of **each property compare result + intercept value**.
