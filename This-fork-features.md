@@ -69,19 +69,19 @@ Example configuration file for linear mode:
     
        <schema>
            <threshold>0.12</threshold>
-	
-	   <property type="id">
+           
+           <property type="id">
 	       <name>ID</name>
-	   </property>
+           </property>
 	
 	
 	   <property lookup="true">
                <name>summary</name>
                <comparator>com.foo.bar.KeywordComparator</comparator>
                <low>0.0</low>
-               <high>0.9</high>	    
-	   </property>
-	
+               <high>0.9</high>
+           </property>
+
            <property lookup="true">
                <name>country</name>
                <comparator>com.foo.bar.NameComparator</comparator>
