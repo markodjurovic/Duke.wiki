@@ -3,7 +3,8 @@ Besides regular Duke mode which uses Bayeses computation of relations between it
 
 * Linear
 In linear mode property compare will return value fallowing formula:
-`result * (high - low) + low`
+`finalResult = result * (high - low) + low`
+
 where result is result of comparator you are using, and high and low are values specified in your Duke configuration file
 
 
