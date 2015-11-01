@@ -51,7 +51,8 @@ Linkage mode (two sets cross compare) is also parallel using number of threads y
 # Example
 Example configuration file for linear mode:
 
-<duke>    
+
+`<duke>    
     <reverseOptimization on="true">
         <ubacacheSize>-1</ubacacheSize>
     </reverseOptimization>
@@ -129,4 +130,4 @@ Example configuration file for linear mode:
 	</property>                
 	
     </schema>
-</duke>
+</duke>`
