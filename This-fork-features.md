@@ -8,25 +8,25 @@ In linear mode property compare will return value fallowing formula:
 where result is result of comparator you are using, and high and low are values specified in your Duke configuration file.
 Final similarity result of two items is sum of property comparison results, normalized to range [0..1].
 To use linear mode it is necessary to specify that in configuration file by:
-`<workingMode on="linear" />`
+    <workingMode on="linear" />
 
 
 * Regression
 
 In regression mode property compare result is value of formula:
-`finalResult = result * high`
+    finalResult = result * high
 
 where parameters are same as above.
 Final similarity result is sum of **each property compare result + intercept value**.
 
 This is useful when you get your coefficients by linear regression of some training data.
 Intercept value is specified in duke configuration file by e.g.:
-`<property intercept="true">
-            <name>interceptValue</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.ActorComparator</comparator>
-            <low>0.0</low>
-            <high>0.46</high>	    
-</property>`
+    <property intercept="true">
+        <name>interceptValue</name>
+        <comparator>co.ray.recommpoc.similarity.Duke.ActorComparator</comparator>
+        <low>0.0</low>
+        <high>0.46</high>
+    </property>
 
 where intercept value in formula is represented with high node value of property configuration. Default intercept value is 0.
 To use linear mode it is necessary to specify that in configuration file by:
