@@ -36,6 +36,7 @@ To use linear mode it is necessary to specify that in configuration file by:
 It is possible to turn on optimization, so if relation item A to item B is calculated, relation of item B to item A will not be recalculated but used same as A->B. To enable this feature in configuration file need to put:
 
 `<reverseOptimization on="true">
+
              <ubacacheSize>10000000</ubacacheSize>
  </reverseOptimization>`
 
