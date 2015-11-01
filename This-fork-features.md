@@ -85,15 +85,15 @@ Example configuration file for linear mode:
                <name>country</name>
                <comparator>com.foo.bar.NameComparator</comparator>
                <low>0.0</low>
-               <high>1.8</high>	    
-	   </property>
+               <high>1.8</high>
+           </property>
 	
        	   <property lookup="true">
                <name>president</name>
                <comparator>com.foo.bar.NameComparator</comparator>
                <low>0.0</low>
-               <high>0.8</high>	    
-	   </property>
+               <high>0.8</high>
+           </property>
 	  
 	   <property lookup="false">
                <name>year</name>
