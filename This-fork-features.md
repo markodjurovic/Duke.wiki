@@ -94,33 +94,33 @@ Example configuration file for linear mode:
                <low>0.0</low>
                <high>0.8</high>
            </property>
-	  
-	   <property lookup="false">
+           
+           <property lookup="false">
                <name>year</name>
                <comparator>com.foo.bar.SimpleComparator</comparator>
                <low>0.0</low>
-               <high>0.4</high>	    
-	   </property>
-		
-	   <property>
+               <high>0.4</high>
+           </property>
+
+           <property>
                <name>keywords</name>
                <comparator>com.foo.bar.NameComparator</comparator>
                <low>0.0</low>
-               <high>0.9</high>	    
-	   </property>
-	
-	   <property lookup="false">
+               <high>0.9</high>
+           </property>
+
+           <property lookup="false">
                <name>city</name>
                <comparator>com.foo.bar.NameComparator</comparator>
                <low>0.0</low>
-               <high>0.3</high>	    
-	   </property>
-	
-	   <property lookup="required">
+               <high>0.3</high>
+           </property>
+
+           <property lookup="required">
                <name>language</name>
                <low>0.0</low>
                <high>0.0</high>
-	   </property>                                
+           </property>                                
 	
       </schema>
     </duke>
