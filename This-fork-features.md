@@ -71,7 +71,7 @@ Example configuration file for linear mode:
            <threshold>0.12</threshold>
            
            <property type="id">
-	       <name>ID</name>
+               <name>ID</name>
            </property>
 	
 	
