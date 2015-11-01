@@ -16,6 +16,7 @@ To use linear mode it is necessary to specify that in configuration file by:
 * Regression
 
 In regression mode property compare result is value of formula:
+
     `finalResult = result * high`
 
 where parameters are same as above.
