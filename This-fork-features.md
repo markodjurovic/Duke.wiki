@@ -73,9 +73,8 @@ Example configuration file for linear mode:
            <property type="id">
                <name>ID</name>
            </property>
-	
-	
-	   <property lookup="true">
+
+           <property lookup="true">
                <name>summary</name>
                <comparator>com.foo.bar.KeywordComparator</comparator>
                <low>0.0</low>
