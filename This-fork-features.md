@@ -68,7 +68,7 @@ Example configuration file for linear mode:
 	
 	
 	   <property lookup="true">
-               <name>genre</name>
+               <name>summary</name>
                <comparator>com.foo.bar.KeywordComparator</comparator>
                <low>0.0</low>
                <high>0.9</high>	    
@@ -116,4 +116,4 @@ Example configuration file for linear mode:
 	   </property>                                
 	
       </schema>
-    </duke>`
+    </duke>
