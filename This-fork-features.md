@@ -35,6 +35,7 @@ Intercept value is specified in duke configuration file by e.g.:
 
 where intercept value in formula is represented with high node value of property configuration. Default intercept value is 0.
 To use linear mode it is necessary to specify that in configuration file by:
+
      <workingMode on="regression" />
 
 By default working mode has value "regular" which means that Duke will work in its regular mode
