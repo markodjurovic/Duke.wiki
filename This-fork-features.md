@@ -52,82 +52,68 @@ Linkage mode (two sets cross compare) is also parallel using number of threads y
 Example configuration file for linear mode:
 
 
-`<duke>    
-    <reverseOptimization on="true">
-        <ubacacheSize>-1</ubacacheSize>
-    </reverseOptimization>
-    <workingMode on="linear" />
-    <treatRequiredPropertiesAsFilter on="true" />
+`    <duke>    
+       <reverseOptimization on="true">
+          <ubacacheSize>-1</ubacacheSize>
+       </reverseOptimization>
+       <workingMode on="linear" />
+       <treatRequiredPropertiesAsFilter on="true" />
     
-    <schema>
-        <threshold>0.12</threshold>
+       <schema>
+           <threshold>0.12</threshold>
 	
-	<property type="id">
-	    <name>ID</name>
-	</property>
+	   <property type="id">
+	       <name>ID</name>
+	   </property>
 	
 	
-	<property lookup="true">
-            <name>genre</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.KeywordComparator</comparator>
-            <low>0.0</low>
-            <high>0.9</high>	    
-	</property>
+	   <property lookup="true">
+               <name>genre</name>
+               <comparator>com.foo.bar.KeywordComparator</comparator>
+               <low>0.0</low>
+               <high>0.9</high>	    
+	   </property>
 	
-        <property lookup="true">
-            <name>actor</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.ActorComparator</comparator>
-            <low>0.0</low>
-            <high>1.8</high>	    
-	</property>
+           <property lookup="true">
+               <name>country</name>
+               <comparator>com.foo.bar.NameComparator</comparator>
+               <low>0.0</low>
+               <high>1.8</high>	    
+	   </property>
 	
-	<property lookup="true">
-            <name>director</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.ActorComparator</comparator>
-            <low>0.0</low>
-            <high>0.8</high>	    
-	</property>
+       	   <property lookup="true">
+               <name>president</name>
+               <comparator>com.foo.bar.NameComparator</comparator>
+               <low>0.0</low>
+               <high>0.8</high>	    
+	   </property>
 	  
-	<property lookup="false">
-            <name>title</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.TitleComparator</comparator>
-            <low>0.0</low>
-            <high>0.4</high>	    
-	</property>
+	   <property lookup="false">
+               <name>year</name>
+               <comparator>com.foo.bar.SimpleComparator</comparator>
+               <low>0.0</low>
+               <high>0.4</high>	    
+	   </property>
 		
-	<property>
-            <name>keywords</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.KeywordComparator</comparator>
-            <low>0.0</low>
-            <high>0.9</high>	    
-	</property>
+	   <property>
+               <name>keywords</name>
+               <comparator>com.foo.bar.NameComparator</comparator>
+               <low>0.0</low>
+               <high>0.9</high>	    
+	   </property>
 	
-	<property lookup="false">
-            <name>year</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.YearComparator</comparator>
-            <low>0.0</low>
-            <high>0.3</high>	    
-	</property>
+	   <property lookup="false">
+               <name>city</name>
+               <comparator>com.foo.bar.NameComparator</comparator>
+               <low>0.0</low>
+               <high>0.3</high>	    
+	   </property>
 	
-	<property lookup="required">
-            <name>language</name>
-	    <low>0.0</low>
-            <high>0.0</high>
-	</property>
-        
-        <property>
-            <name>writer</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.ActorComparator</comparator>
-            <low>0.0</low>
-            <high>0.2</high>	    
-	</property>
-        
-        <property>
-            <name>producer</name>
-            <comparator>co.ray.recommpoc.similarity.Duke.ActorComparator</comparator>
-            <low>0.0</low>
-            <high>0.3</high>	    
-	</property>                
+	   <property lookup="required">
+               <name>language</name>
+	       <low>0.0</low>
+               <high>0.0</high>
+	   </property>                                
 	
     </schema>
 </duke>`
