@@ -7,6 +7,8 @@ In linear mode property compare will return value fallowing formula:
 
 where result is result of comparator you are using, and high and low are values specified in your Duke configuration file.
 Final similarity result of two items is sum of property comparison results, normalized to range [0..1].
+To use linear mode it is necessary to specify that in configuration file by:
+`<workingMode on="linear" />`
 
 
 * Regression
@@ -26,3 +28,15 @@ Intercept value is specified in duke configuration file by e.g.:
 </property>`
 
 where intercept value in formula is represented with high node value of property configuration. Default intercept value is 0.
+To use linear mode it is necessary to specify that in configuration file by:
+`<workingMode on="regression" />`
+
+# Optimization
+
+It is possible to turn on optimization, so if relation item A to item B is calculated, relation of item B to item A will not be recalculated but used same as A->B. To enable this feature in configuration file need to put:
+
+`<reverseOptimization on="true">
+        <ubacacheSize>10000000</ubacacheSize>
+ </reverseOptimization>`
+
+ubacacheSize value represents maximum number of relations that can be cached. If it's value is -1 (default value) all relations will be cached. This solution is fastest but demand more memory.
